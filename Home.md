@@ -20,5 +20,5 @@ Beside its name, the service shall be executed within a specific context:
 - **exception** send error message if the service execution has failed or was denied 
 
 ## What is a Drumee Module?
-A Drumee Module may be a CommonJS or EcmaScript module, extended from a [Drumee Core module](https://github.com/drumee/server-core). 
+A Drumee Module may be a CommonJS or EcmaScript module, extended from a [Drumee Core module](https://github.com/drumee/server-core/wiki). 
 
