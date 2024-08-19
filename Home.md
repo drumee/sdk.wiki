@@ -13,4 +13,4 @@ A Drumee service is defined by
 - **input**
 - **output**
 ## What is a Drumee Module?
-A Drumee Module may be a CommonJS or EcmaScript module, extended from a ![Drumee Core module](https://github.com/drumee/server-core). 
+A Drumee Module may be a CommonJS or EcmaScript module, extended from a [Drumee Core module](https://github.com/drumee/server-core). 
