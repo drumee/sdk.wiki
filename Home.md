@@ -3,6 +3,8 @@
 - There is a single endpoint path to reach all the services exported by the server i.e /-/svc/
 - Each service is reachable through its unique name, which is *module*.*method*
 - Drumee services are **restful** and are reachable through the syntax: protocol://hostname/-/svc/*module*.*method*?*encoded-data-set*
+- Drumee Service Router is totally dedicated to data processing. All User Interactions are delegated to the client-side application. 
+![Data Exchange Priciples](https://github.com/drumee/.github/blob/main/profile/images/data-exchange.png)
 ## What is a Drumee Service?
 A Drumee service is defined by 
 - **name**=*module*.*method which is made of a module name and a method name
