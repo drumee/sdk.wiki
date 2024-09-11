@@ -12,7 +12,7 @@ Therefore, by design, it is not possible to carry User Interaction code in the s
 
 ## What is a Drumee Service?
 There are 2 ways to run a Drumee Service.
-- Using restful APIs, i.e https://endpoint.host/-/svc/*module*.*method*
+- Using restful APIs, i.e protocol://endpoint.host/-/svc/*module*.*method*
 - Using Drumee SDK functions, directly callable from the UI toolkit, see example below.
 
 In both cases, the general principles are the same:
