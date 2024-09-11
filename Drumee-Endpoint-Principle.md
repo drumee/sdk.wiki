@@ -1,5 +1,5 @@
 # General principle
-The server provide resources. The user uses resources. The user needs to run services to get resources. The server accepts to run service only if the user privilege is matches the permission required to execute the requested service.
+The server provide resources. The user uses resources. The user needs to run services to get resources. However no service will be executed without passing through access control check. This means that the server accepts to run a service only if the user privilege matches the permission required to execute the requested service. 
 ## Resource
 Any kind of content hosted on the server, e.g files, databases, computation, etc. Each resource belongs to a virtual host (hub) identified by a unique id. Each resource is identified by its unique id inside the hub it belongs to. Each resource is protected by its access rules, i.e permission granted to a specific user or group of users. 
 ## User
