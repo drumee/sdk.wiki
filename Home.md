@@ -1,16 +1,46 @@
 # Drumee Service Routing Rules
 - Unlike other Web Applications there is no hard-coded routes in the back-end code
-- There is a single endpoint path to reach all the services exported by the server i.e /-/svc/
+- There is a single endpoint path to reach all the services exported by the server, i.e /-/svc/
 - Each service is reachable through its unique name, which is *module*.*method*
-- Drumee services are **restful** and are reachable through the syntax: protocol://hostname/-/svc/*module*.*method*?*encoded-data-set*
-- Drumee Service Router is totally dedicated to data processing. All User Interactions are delegated to the client-side application. Therefore, by design, it is not possible to carry User Interaction code in the server-side code.
+- Drumee services are **restful** and are reachable through the syntax: protocol://hostname/-/svc/*module*.*method* or the frontend SDK methods.
+- A permission requirement must be defined for each service, e.g read, write, admin...
+- A service request will be only executed if the frontend privilege matches the permission requirements. 
+- Drumee Service Runner is totally dedicated to data processing. All User Interactions are delegated to the client-side application. 
+Therefore, by design, it is not possible to carry User Interaction code in the server-side code.
 
 ![Data Exchange Priciples](https://github.com/drumee/.github/blob/main/profile/images/data-exchange.png)
 
 ## What is a Drumee Service?
-From the API point of view, a Drumee services is a **restful** request reachable through the syntax protocol://hostname/-/svc/*module*.*method*?*encoded-data-set*.
+There are 2 ways to run a Drumee Service.
+- Using restful APIs, i.e https://endpoint.host/-/svc/*module*.*method*
+- Using Drumee SDK functions, directly callable from the UI toolkit, see example below.
 
-From the application point of view, a Drumee service is a method/function exported by a Drumee Module. It's defined by a unique name, based on dotted notation *module*.*method, which is made of a module name and a method name.
+In both cases, the general principles are the same:
+- GET arguments may be a URL-encoded JSON object or a string of URL-encoded key-value pairs
+- POST/DELETE/PUT arguments are JSON OBJECT or ARRAY embodied in the request body
+
+### Examples 
+- Send a GET request using Drumee SDK API
+```console
+this.fetchService("mymodule.mymethod", {myfield:myvalue, ...mydata}).then((response_data)=>{...}).catch(()=>{})
+```
+- Send a GET request using curl 
+```console
+curl -X GET https://endpoint.host/-/svc/mymodule.mymethod?myfield=myvalue&...
+```
+- Send a POST/DELETE/PUT request using Drumee SDK API
+```console
+this.postService("mymodule.mymethod", {myfield:myvalue, ...mydata}).then((response_data)=>{...}).catch(()=>{})
+```
+- Send a POST request using curl
+```console
+curl -X POST https://endpoint.host/-/svc/mymodule.mymethod \
+     -H "Content-Type: application/json" \
+     -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
+     -d '{
+           "myfield": "myvalue", ...
+         }'
+```
 
 Beside its name, the service shall be executed within a specific context:
 - **session** defines the privileges granted to the incoming request
