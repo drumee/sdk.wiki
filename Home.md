@@ -44,9 +44,9 @@ curl -X POST https://endpoint.host/-/svc/mymodule.mymethod \
 
 Beside its name, the service shall be executed within a specific context:
 - **session** defines the privileges granted to the incoming request
-- **acl (Access Control List)** checks the permission required to run the requested service against the session privilege
-- **input** parses and analyses data provided to run the service
-- **output** sends data returned by the method, if applicable
+- **acl** implements fine grain security check [see ACL principle](https://github.com/drumee/sdk/wiki/Access-Control-List)
+- **input** parses and analyses data sent by the frontend, provide input data to the SDK during the session being
+- **output** format data returned by the service, send it as restful response.
 - **exception** send error message if the service execution has failed or was denied 
 
 ## What is a Drumee Module?
