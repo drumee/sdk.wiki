@@ -10,4 +10,4 @@ Drumee ACL is a JSON file used to
 - Define the permission required to run the service
 - Define the scope of the requested service
 
-[Example](https://github.com/drumee/services-router/blob/main/acl/desk.json#L41)
+[Example](https://github.com/drumee/sdk/wiki/ACL-example)
