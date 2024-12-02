@@ -1,4 +1,5 @@
-## Example https://drumee.io/-/svc/yp.hello
+## https://drumee.io/-/svc/yp.hello
+
 This request will use the module yellow page defined in [service/yp.js](https://github.com/drumee/services-router/blob/main/service/yp.js)
 
 The method that will be invoked is [hello](https://github.com/drumee/services-router/blob/main/service/yp.js#L246)
