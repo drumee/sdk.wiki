@@ -10,10 +10,13 @@ Therefore, by design, it is not possible to carry User Interaction code in the s
 
 ![Data Exchange Priciples](https://github.com/drumee/.github/blob/main/profile/images/data-exchange.png)
 
+[See ACL example](https://github.com/drumee/sdk/wiki/ACL-example)
+
 ## What is a Drumee Service?
 There are 2 ways to run a Drumee Service.
 - Using restful APIs, i.e protocol://endpoint.host/-/svc/*module*.*method*
 - Using Drumee SDK functions, directly callable from the UI toolkit, see example below.
+
 
 In both cases, the general principles are the same:
 - GET arguments may be a URL-encoded JSON object or a string of URL-encoded key-value pairs
