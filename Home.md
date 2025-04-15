@@ -5,7 +5,7 @@
 - Drumee services are **restful** and are reachable through the syntax: protocol://hostname/-/svc/*module*.*method* or the frontend SDK methods.
 - A permission requirement must be defined for each service, e.g read, write, admin...
 - A service request will be only executed if the frontend privilege matches the permission requirements. 
-- Drumee Service Runner is totally dedicated to data processing. All User Interactions are delegated to the client-side application. 
+- Drumee Service Runner is a pure Data-driven server, totally dedicated to data processing. All User Interactions are delegated to the client-side application. [Checkout this link](https://github.com/drumee#the-frontend) 
 Therefore, by design, it is not possible to carry User Interaction code in the server-side code.
 
 ![Data Exchange Priciples](https://github.com/drumee/.github/blob/main/profile/images/data-exchange.png)
